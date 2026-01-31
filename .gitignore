@@ -1,0 +1,4 @@
+__pycache__/
+# Model artifacts
+phase1_model/
+grader_model/

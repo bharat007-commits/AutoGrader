@@ -1,0 +1,29 @@
+# Ready-to-run CLI commands for MCP auto-grading
+
+# --- High-confidence AUTO_GRADE tests ---
+
+python llm_client_demo.py --question "What is the SI unit of force?" --reference "Newton" --student_answer "The SI unit of force is the newton."
+
+python llm_client_demo.py --question "What is the SI unit of mass?" --reference "Kilogram" --student_answer "The SI unit of mass is kilogram."
+
+python llm_client_demo.py --question "What is the SI unit of acceleration?" --reference "meter per second squared" --student_answer "The SI unit of acceleration is meter per second squared."
+
+python llm_client_demo.py --question "Write the formula for force." --reference "F = m × a" --student_answer "Force equals mass multiplied by acceleration."
+
+python llm_client_demo.py --question "State Newton’s Second Law of Motion." --reference "Force equals mass times acceleration." --student_answer "The force on an object equals its mass multiplied by its acceleration."
+
+# --- Definition-based (still AUTO_GRADE) ---
+
+python llm_client_demo.py --question "What is acceleration?" --reference "Rate of change of velocity" --student_answer "Acceleration is the rate of change of velocity."
+
+python llm_client_demo.py --question "What is momentum?" --reference "Product of mass and velocity" --student_answer "Momentum is mass multiplied by velocity."
+
+# --- Relationship questions ---
+
+python llm_client_demo.py --question "If force is constant, how does mass affect acceleration?" --reference "Acceleration decreases as mass increases" --student_answer "Acceleration decreases when mass increases."
+
+# --- Intentional NEEDS_REVIEW tests ---
+
+python llm_client_demo.py --question "Is force required to maintain uniform motion?" --reference "No net force is required" --student_answer "Yes, force is required to keep an object moving."
+
+python llm_client_demo.py --question "Can an object have zero velocity but nonzero acceleration?" --reference "Yes" --student_answer "No, acceleration must be zero."
